@@ -1,4 +1,4 @@
-# 🌿 SIGIPLYS Hydroponic Controller V2.0 — ML/AI Enhanced
+# 🌿 SIGIPLYS Hydroponic Controller V2.0 — ML Enabled
 
 An ESP8266-based indoor hydroponic automation system that extends V1.1
 with four on-device machine learning modules: a Kalman filter for sensor
